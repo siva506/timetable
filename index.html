@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Time Table Management System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>📘 Time Table Management System</h1>
+
+  <table id="timetable">
+    <thead>
+      <tr>
+        <th>Day</th>
+        <th>Subject Name</th>
+        <th>Subject Code</th>
+        <th>Faculty Name</th>
+        <th>Start Time</th>
+        <th>End Time</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <div class="form-container">
+    <h2>Add / Edit Entry</h2>
+    <form id="entryForm">
+      <input type="hidden" id="editIndex" />
+
+      <label for="day">Day:</label>
+      <select id="day" required>
+        <option value="">Select Day</option>
+        <option>Monday</option>
+        <option>Tuesday</option>
+        <option>Wednesday</option>
+        <option>Thursday</option>
+        <option>Friday</option>
+        <option>Saturday</option>
+      </select>
+
+      <label for="subjectName">Subject Name:</label>
+      <input type="text" id="subjectName" required />
+
+      <label for="subjectCode">Subject Code:</label>
+      <input type="text" id="subjectCode" required />
+
+      <label for="facultyName">Faculty Name:</label>
+      <input type="text" id="facultyName" required />
+
+      <label for="startTime">Start Time:</label>
+      <input type="time" id="startTime" required />
+
+      <label for="endTime">End Time:</label>
+      <input type="time" id="endTime" required />
+
+      <button type="submit">Add to Timetable</button>
+    </form>
+
+    <button id="submitTimetable">Submit Timetable</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
